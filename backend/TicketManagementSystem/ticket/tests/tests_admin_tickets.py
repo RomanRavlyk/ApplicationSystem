@@ -6,8 +6,8 @@ from rest_framework.reverse import reverse
 from ..models import Ticket, SupportTicketMarks
 from users.models import CustomUser
 
-
-@unittest.skip('skip')
+#
+# @unittest.skip('skip')
 class UserAdminTests(BaseTest):
 
     def setUp(self):
