@@ -5,7 +5,7 @@ TechStack:
 - **PostgreSQL**
 - **Docker**
 
-A Django application for managing support tickets with role-based permissions, authentication, and containerized deployment.  
+A Django application for managing tickets with role-based permissions, authentication, and containerized deployment.  
 Data is stored in **PostgreSQL** via Django ORM, and the project is fully containerized using **Docker** and **Docker Compose**.
 
 ## Features
